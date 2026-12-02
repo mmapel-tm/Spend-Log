@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: spendlog
+    ports:
+      - "5432:5432"
+    volumes:
+      - spendlog_data:/var/lib/postgresql/data
+volumes:
+  spendlog_data:
